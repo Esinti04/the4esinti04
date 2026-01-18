@@ -1,0 +1,119 @@
+/* GENEL AYARLAR */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f2f2f2;
+    transition: background 1.5s ease;
+}
+
+/* KART */
+.card {
+    width: 360px;
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* SAAT */
+#clock {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+/* PROFİL FOTO */
+.profil {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* BAŞLIKLAR */
+h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.alt {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 18px;
+    margin: 20px 0 10px;
+}
+
+/* LİSTE */
+ul {
+    list-style: none;
+}
+
+ul li {
+    margin: 6px 0;
+}
+
+/* BUTONLAR */
+.btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.btn:hover {
+    transform: scale(1.03);
+    opacity: 0.9;
+}
+
+/* INSTAGRAM BUTON */
+.instagram {
+    background: linear-gradient(
+        45deg,
+        #f09433,
+        #e6683c,
+        #dc2743,
+        #cc2366,
+        #bc1888
+    );
+}
+
+/* TELEFON UYUMU */
+@media (max-width: 600px) {
+    .card {
+        width: 100%;
+        margin: 10px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
+    h2 {
+        font-size: 17px;
+    }
+
+    .btn {
+        font-size: 16px;
+    }
+}
